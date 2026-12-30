@@ -1,0 +1,11 @@
+[package]
+name = "decoder"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+chessdoom-codec = { path = "../codec" }
+anyhow.workspace = true
+clap.workspace = true
+sha2.workspace = true
