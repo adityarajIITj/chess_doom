@@ -1,0 +1,27 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/codec",
+    "crates/doom-sys",
+    "crates/encoder",
+    "crates/decoder",
+    "crates/chessdoom",
+]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+shakmaty = "0.30"
+pgn-reader = "0.29"
+zstd = "0.14"
+rayon = "1.12"
+crc32fast = "1.5"
+sha2 = "0.11"
+clap = { version = "4.6", features = ["derive"] }
+minifb = "0.29"
+cc = "1.16"
+anyhow = "1.0"
+thiserror = "2.0"
