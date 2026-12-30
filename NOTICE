@@ -1,0 +1,10 @@
+ChessDOOM
+Copyright 2026 ChessDOOM Contributors
+
+This product includes software developed under the Apache License, Version 2.0.
+
+Third-Party Notices:
+- vendor/PureDOOM.h: PureDOOM (https://github.com/Daivuk/PureDOOM)
+  Copyright (C) 1993-1996 by id Software, Inc.
+  Distributed under the terms of the DOOM Source Code License as published by
+  id Software. It is NOT covered by the Apache License, Version 2.0.
